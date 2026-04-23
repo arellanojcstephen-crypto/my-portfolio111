@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* NAVBAR */
+.main-nav {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #6c8cd5;
+    padding: 10px;
+    margin: 0;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* SUB MENU */
+.sub-menu {
+    border: 1px solid black;
+    height: 10vh;
+    width: 100%;
+    background: #6c8cd5;
+    position: fixed;
+    top: 60px;
+}
+
+.sub-menu a {
+    text-decoration: none;
+    color: #800100;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 10%;
+}
+
+.about img {
+    width: 300px;
+    height: 300px;
+    border-radius: 30%;
+}
+
+/* SECTIONS */
+.sections {
+    margin-top: 20vh;
+}
+
+.sections div {
+    min-height: 80vh;
+}
+
+/* TABLE */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 60%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 25px;
+}
+
+th {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+.birthday {
+    background-color: gray;
+}
+
+.birthday:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+
+/* CARDS */
+.card img {
+    height: 150px;
+    object-fit: cover;
+}
